@@ -1,4 +1,4 @@
-baseURL = 'https://blog.vocaliza.app/'
+baseURL = 'https://green-code-labs.github.io/vocaliza-blog/'
 languageCode = 'pt-br'
 title = 'Blog da Vocaliza - IA de Voz e Automação de Atendimento'
 theme = 'PaperMod'
